@@ -6,13 +6,13 @@
   <title>Iftakhar Majumder — Researcher &amp; Software Engineer</title>
   <meta name="description" content="Iftakhar Majumder — Computer Science & Engineering student researching AI, computational biology and machine learning, and building backend, full-stack and cloud-native systems.">
   <meta name="author" content="Iftakhar Majumder">
-  <meta name="theme-color" content="#080b11">
+  <meta name="theme-color" content="#050812">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Iftakhar Majumder — Researcher &amp; Software Engineer">
   <meta property="og:description" content="AI, computational biology and machine learning research. Backend, full-stack and cloud-native engineering.">
   <meta property="og:url" content="https://iftakhar005.github.io/">
   <link rel="canonical" href="https://iftakhar005.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e151f'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%2355d3c2'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='12' fill='%2355d3c2' text-anchor='middle'%3EIM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a1226'/%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='none' stroke='%236b9bff'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='12' fill='%236b9bff' text-anchor='middle'%3EIM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -25,25 +25,25 @@
       color-scheme: dark;
 
       /* Surfaces */
-      --bg: #080b11;
-      --bg-elev: #0b1018;
-      --surface: #0e151f;
-      --surface-2: #121b27;
+      --bg: #050812;
+      --bg-elev: #080d1c;
+      --surface: #0a1226;
+      --surface-2: #0f1a36;
 
       /* Lines */
-      --border: #1c2836;
-      --border-strong: #2b3b4d;
+      --border: #16254a;
+      --border-strong: #28407a;
 
       /* Text */
-      --text: #e9eff6;
-      --text-2: #a9b8c9;
-      --text-3: #75879c;
+      --text: #eaf1ff;
+      --text-2: #aebfe0;
+      --text-3: #7a8fbb;
 
       /* Single accent */
-      --accent: #55d3c2;
-      --accent-hover: #7ce6d8;
-      --accent-tint: rgba(85, 211, 194, 0.10);
-      --accent-line: rgba(85, 211, 194, 0.34);
+      --accent: #6b9bff;
+      --accent-hover: #b4ccff;
+      --accent-tint: rgba(96, 150, 255, 0.10);
+      --accent-line: rgba(96, 150, 255, 0.34);
 
       /* Shape & depth */
       --radius-sm: 6px;
@@ -68,13 +68,12 @@
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      zoom: 1.1;
       background: var(--bg);
-      background-image: radial-gradient(1000px 520px at 78% -12%, rgba(85, 211, 194, 0.045), transparent 62%);
+      background-image: radial-gradient(900px 600px at 82% -10%, rgba(150, 190, 255, 0.16), transparent 60%), radial-gradient(700px 500px at 0% 100%, rgba(40, 80, 220, 0.14), transparent 65%);
       background-attachment: fixed;
       color: var(--text);
       font-family: var(--font-sans);
-      font-size: 16px;
+      font-size: 17.6px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
@@ -85,13 +84,13 @@
     a { color: inherit; }
     ul { margin: 0; padding: 0; list-style: none; }
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-    ::selection { background: rgba(85, 211, 194, 0.24); color: var(--text); }
+    ::selection { background: rgba(96, 150, 255, 0.24); color: var(--text); }
 
     .icon { width: 15px; height: 15px; flex: none; }
     .container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
     .skip-link {
       position: absolute; left: 16px; top: -60px; z-index: 200;
-      background: var(--accent); color: #04100e; padding: 9px 14px;
+      background: var(--accent); color: #040a1c; padding: 9px 14px;
       border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;
       transition: top 0.2s var(--ease);
     }
@@ -104,12 +103,12 @@
       position: sticky; top: 0; z-index: 100;
       height: var(--nav-h);
       border-bottom: 1px solid var(--border);
-      background: rgba(8, 11, 17, 0.86);
+      background: rgba(5, 8, 18, 0.82);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
     }
     .nav-inner {
-      position: relative; height: 120%;
+      position: relative; height: 100%;
       display: flex; align-items: center; justify-content: space-between; gap: 24px;
     }
     .brand {
@@ -247,8 +246,8 @@
       transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease), background 0.2s var(--ease);
     }
     .btn:hover { transform: translateY(-2px); border-color: var(--accent-line); color: var(--accent); }
-    .btn-primary { background: var(--accent); border-color: var(--accent); color: #04100e; font-weight: 650; box-shadow: 0 6px 18px rgba(85, 211, 194, 0.14); }
-    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #04100e; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #040a1c; font-weight: 650; box-shadow: 0 6px 18px rgba(96, 150, 255, 0.14); }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #040a1c; }
     .btn-ghost { background: transparent; border-color: transparent; color: var(--text-2); }
     .btn-ghost:hover { color: var(--accent); background: var(--accent-tint); }
 
@@ -356,6 +355,41 @@
     .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
     .js .reveal.in { opacity: 1; transform: none; }
 
+
+    /* Moonlit-blade theme extras */
+    #fx { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+    .site-nav, main, .site-footer { position: relative; z-index: 1; }
+    .site-nav { position: sticky; z-index: 100; }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before {
+      content: ''; position: absolute; left: -10%; top: 58%; width: 120%; height: 3px; z-index: 0;
+      background: linear-gradient(90deg, transparent, #2447ff 30%, #8fb2ff 52%, #2447ff 72%, transparent);
+      transform: rotate(-24deg); transform-origin: center; filter: drop-shadow(0 0 14px #3d6bff) drop-shadow(0 0 40px #2447ff);
+      opacity: .85; animation: slash 7s var(--ease) infinite;
+    }
+    @keyframes slash { 0%,100% { opacity: .35; } 45% { opacity: .95; } }
+    .hero-grid { position: relative; z-index: 1; }
+    .hero-grid > * { min-width: 0; }
+    .hero h1 .accent-text { background: linear-gradient(100deg, #6b9bff, #d4e2ff 60%, #6b9bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .card { background: linear-gradient(180deg, rgba(15, 26, 54, 0.78), rgba(8, 14, 32, 0.78)); backdrop-filter: blur(6px); }
+    .card:hover { box-shadow: 0 0 0 1px var(--accent-line), 0 16px 40px rgba(36, 71, 255, 0.18); }
+    .profile-card { background: linear-gradient(180deg, rgba(15, 26, 54, 0.85), rgba(8, 14, 32, 0.85)); }
+    .bio-viz { margin-top: 16px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(5, 8, 18, 0.6); overflow: hidden; }
+    .bio-viz canvas { display: block; width: 100%; height: 150px; }
+    .seq {
+      display: flex; gap: 0; overflow: hidden; white-space: nowrap; border-top: 1px solid var(--border);
+      font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.22em; color: var(--text-3); padding: 7px 10px;
+      mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    }
+    .seq span { display: inline-block; padding-right: 1.4em; animation: marq 28s linear infinite; }
+    .seq b { color: var(--accent); font-weight: 500; }
+    @keyframes marq { to { transform: translateX(-100%); } }
+    .tokens { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+    .tok { font-family: var(--font-mono); font-size: 0.68rem; padding: 3px 7px; border-radius: 4px; color: var(--text); border: 1px solid var(--accent-line); background: rgba(96, 150, 255, var(--a, .1)); }
+    .section::before { content: ''; display: block; height: 1px; margin: -84px 0 83px; background: linear-gradient(90deg, transparent, var(--accent-line), transparent); }
+    @media (prefers-reduced-motion: reduce) { .hero::before, .seq span { animation: none; } }
+
     /* ------------------------------------------------------------------
        Responsive
     ------------------------------------------------------------------ */
@@ -377,7 +411,7 @@
       .nav-links a { padding: 11px 12px; font-size: 0.9rem; }
       .nav-links a.active::after { left: 12px; right: auto; width: 20px; bottom: 6px; }
       .nav-contact { display: none; }
-      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-grid, .about-grid { grid-template-columns: minmax(0, 1fr); }
       .hero { padding: 44px 0 40px; }
       .hero h1 { max-width: 24ch; }
       .profile-card { max-width: 520px; }
@@ -412,6 +446,7 @@
   </style>
 </head>
 <body>
+  <canvas id="fx" aria-hidden="true"></canvas>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
     <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
@@ -469,6 +504,11 @@
           <div class="monogram">IM</div>
           <h2>Iftakhar Majumder</h2>
           <p class="subtitle">Researcher &amp; software engineer</p>
+          <div class="bio-viz" aria-hidden="true">
+            <canvas id="helix"></canvas>
+            <div class="seq"><span>M<b>K</b>TAYIAKQRQISFVKSHFSRQLEERLGLIEVQ<b>A</b>PILSRVGDGTQDNLSGAEKAVQVKVKALPDAQFEVV<b>H</b>SLAKWKRQTLGQHDFSAGEGLYTHMKALRPDEDRLSPLHSVYVDQWDWERVMGDGERQFSTLKSTVEAIWAGIKATEAAVSEEFGLAPFLPDQIHFVHSQELLSRYPDLDAKGRERAIAKDLGAVFLVGIGGKLSDGHRHDVRAPDYDDWSTPSELGHAGLNGDILVWNPVLEDAFELSSMGIRVDADTLKHQLALTGDEDRLELEWHQALLRGEMPQTIGGGIGQSRLTMLLLQLPHIGQVQAGVWPAAVRESVAGLL</span></div>
+          </div>
+          <div class="tokens" aria-hidden="true"><span class="tok" style="--a:.28">attention</span><span class="tok" style="--a:.5">peptide</span><span class="tok" style="--a:.16">is</span><span class="tok" style="--a:.38">a</span><span class="tok" style="--a:.62">language</span><span class="tok" style="--a:.2">of</span><span class="tok" style="--a:.45">residues</span></div>
           <dl class="facts">
             <div class="fact"><dt>Focus</dt><dd>AI · Computational biology · ML</dd></div>
             <div class="fact"><dt>Research</dt><dd>AMPs, protein models, drift adaptation</dd></div>
@@ -855,7 +895,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>© 2026 Iftakhar Majumder · Dhaka, Bangladesh</span>
-      <span>Semantic HTML and CSS · Last updated November 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </footer>
 
@@ -975,6 +1015,26 @@
         });
       });
     })();
+
+      // Moonlit snow + protein helix (decorative; paused for reduced motion).
+      (function () {
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var fx = document.getElementById('fx'), c = fx.getContext('2d'), flakes = [], W, H, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        function size() { W = innerWidth; H = innerHeight; fx.width = W * dpr; fx.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0);
+          var n = Math.round(W * H / 14000); flakes = []; for (var i = 0; i < n; i++) flakes.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.8 + .4, v: Math.random() * .6 + .2, d: Math.random() * 6.28 }); }
+        function snow() { c.clearRect(0, 0, W, H); c.fillStyle = 'rgba(200,220,255,.75)';
+          flakes.forEach(function (f) { f.y += f.v; f.d += .01; f.x += Math.sin(f.d) * .35 + .15; if (f.y > H) { f.y = -4; f.x = Math.random() * W; } if (f.x > W) f.x = 0;
+            c.globalAlpha = .25 + f.r / 3; c.beginPath(); c.arc(f.x, f.y, f.r, 0, 6.283); c.fill(); }); c.globalAlpha = 1; }
+        var hx = document.getElementById('helix'), hc = hx.getContext('2d'), t = 0;
+        function helix() { var w = hx.clientWidth, h = hx.clientHeight; if (hx.width !== w * dpr) { hx.width = w * dpr; hx.height = h * dpr; hc.setTransform(dpr, 0, 0, dpr, 0, 0); }
+          hc.clearRect(0, 0, w, h); var N = 46, amp = h * .34, mid = h / 2;
+          for (var i = 0; i < N; i++) { var x = 10 + i * (w - 20) / (N - 1), a = i * .42 + t, y1 = mid + Math.sin(a) * amp, y2 = mid - Math.sin(a) * amp, z = Math.cos(a);
+            hc.strokeStyle = 'rgba(96,150,255,' + (.15 + .15 * (1 + z)) + ')'; hc.lineWidth = 1; hc.beginPath(); hc.moveTo(x, y1); hc.lineTo(x, y2); hc.stroke();
+            hc.fillStyle = 'rgba(' + (z > 0 ? '180,204,255' : '60,100,230') + ',' + (.55 + .4 * z) + ')'; hc.beginPath(); hc.arc(x, y1, 2.6 + z * 1.2, 0, 6.283); hc.fill();
+            hc.fillStyle = 'rgba(' + (z < 0 ? '180,204,255' : '60,100,230') + ',' + (.55 - .4 * z) + ')'; hc.beginPath(); hc.arc(x, y2, 2.6 - z * 1.2, 0, 6.283); hc.fill(); } }
+        function loop() { t += .025; snow(); helix(); if (!reduce) requestAnimationFrame(loop); }
+        size(); addEventListener('resize', function () { size(); if (reduce) { snow(); helix(); } }); loop();
+      })();
   </script>
 </body>
 </html>
