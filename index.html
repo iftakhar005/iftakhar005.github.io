@@ -255,7 +255,7 @@
     /* ------------------------------------------------------------------
        Hero
     ------------------------------------------------------------------ */
-    .hero { padding: 34px 0 52px; border-bottom: 1px solid var(--border); scroll-margin-top: var(--nav-h); }
+    .hero { min-height: calc((100vh / 1.1) - var(--nav-h)); display: flex; align-items: center; padding: 34px 0 52px; border-bottom: 1px solid var(--border); scroll-margin-top: var(--nav-h); }
     .hero-grid {
       display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(290px, 0.85fr);
       gap: 44px; align-items: start;
@@ -374,6 +374,7 @@
     @keyframes slash { 0%,100% { opacity: .35; } 45% { opacity: .95; } }
     .hero-grid { position: relative; z-index: 1; }
     .hero-grid > * { min-width: 0; }
+    .hero-grid { width: 100%; align-items: center; }
     .hero h1 .accent-text { background: linear-gradient(100deg, #6b9bff, #d4e2ff 60%, #6b9bff); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .card { background: linear-gradient(180deg, rgba(15, 26, 54, 0.78), rgba(8, 14, 32, 0.78)); backdrop-filter: blur(6px); }
     .card:hover { box-shadow: 0 0 0 1px var(--accent-line), 0 16px 40px rgba(36, 71, 255, 0.18); }
@@ -416,7 +417,7 @@
       .nav-links a.active::after { left: 12px; right: auto; width: 20px; bottom: 6px; }
       .nav-contact { display: none; }
       .hero-grid, .about-grid { grid-template-columns: minmax(0, 1fr); }
-      .hero { padding: 44px 0 40px; }
+      .hero { padding: 44px 0 40px; min-height: 0; display: block; }
       .hero h1 { max-width: 24ch; }
       .profile-card { max-width: 520px; }
     }
