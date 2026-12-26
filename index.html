@@ -114,7 +114,7 @@
     }
     .brand {
       display: inline-flex; align-items: center; gap: 10px;
-      text-decoration: none; font-size: 0.94rem; font-weight: 650;
+      text-decoration: none; font-size: 1.05rem; font-weight: 700;
       letter-spacing: -0.02em; white-space: nowrap;
     }
     .brand-mark {
@@ -265,6 +265,8 @@
       font-size: clamp(2.1rem, 3.6vw, 3.1rem);
       line-height: 1.13; letter-spacing: -0.045em; font-weight: 650;
     }
+    .hero h1.hero-name { margin-top: 18px; max-width: none; font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.02; letter-spacing: -0.055em; }
+    .hero-tagline { margin-top: 18px; max-width: 30ch; font-size: clamp(1.25rem, 2.1vw, 1.7rem); font-weight: 600; line-height: 1.28; letter-spacing: -0.03em; color: var(--text); }
     .hero-lead { margin-top: 22px; max-width: 660px; color: var(--text-2); font-size: 0.96rem; line-height: 1.7; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 28px; }
 
@@ -433,7 +435,7 @@
     @media (max-width: 480px) {
       .brand span:last-child { display: none; }
       .kicker { font-size: 0.62rem; letter-spacing: 0.08em; }
-      .hero h1 { font-size: 2.05rem; }
+      .hero h1.hero-name { font-size: 2.7rem; }
       .hero-actions .btn { flex: 1 1 45%; }
       .fact { grid-template-columns: 1fr; gap: 2px; }
       .footer-inner { flex-direction: column; }
@@ -489,7 +491,8 @@
       <div class="container hero-grid">
         <div class="reveal">
           <span class="kicker">Computer Science &amp; Engineering · UIU</span>
-          <h1>Building <span class="accent-text">intelligent systems</span> at the intersection of AI, biology, and software engineering.</h1>
+          <h1 class="hero-name">Iftakhar <span class="accent-text">Majumder</span></h1>
+          <p class="hero-tagline">Building intelligent systems at the intersection of AI, biology, and software engineering.</p>
           <p class="hero-lead">
             Final-year CSE student working across machine learning and computational biology — from antimicrobial peptides and protein representations to efficient model adaptation — while building backend, full-stack and cloud-native systems.
           </p>
